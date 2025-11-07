@@ -1,0 +1,16 @@
+<svg width="180" height="48" viewBox="0 0 180 48" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background -->
+  <rect width="180" height="48" fill="white" rx="4"/>
+  
+  <!-- Icon -->
+  <rect x="8" y="12" width="24" height="24" rx="4" fill="#2563eb"/>
+  <path d="M20 18 L20 30 M14 24 L26 24" stroke="white" stroke-width="2.5" stroke-linecap="round"/>
+  
+  <!-- Text -->
+  <text x="40" y="28" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#1e293b">
+    Customer Logo
+  </text>
+  <text x="40" y="38" font-family="Arial, sans-serif" font-size="10" fill="#64748b">
+    Replace with actual logo
+  </text>
+</svg>
